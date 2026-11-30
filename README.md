@@ -1,11 +1,8 @@
 # sinkline
 
 [![ci](https://github.com/samiali38183/sinkline/actions/workflows/ci.yml/badge.svg)](https://github.com/samiali38183/sinkline/actions/workflows/ci.yml)
-![python](https://img.shields.io/badge/python-3.9%E2%80%933.13-blue)
-![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
-![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
-**sinkline scans Python web apps for security bugs by following user input through the code, and reports it only when it reaches something dangerous without being cleaned first.**
+sinkline scans Python web apps for security bugs. It follows user input through the code and reports it only when the input reaches a dangerous call without being cleaned first.
 
 ![Recall and precision of sinkline, Bandit and Semgrep on a held-out set of CodeQL's Python test cases. Taint classes, 219 labeled bugs: sinkline recall 0.40, precision 0.77; Bandit 0.16 and 0.77; Semgrep 0.24 and 0.46. Property classes, 127 labeled bugs: sinkline 0.00 recall, Bandit 0.24, Semgrep 0.18.](docs/img/heldout.png)
 
